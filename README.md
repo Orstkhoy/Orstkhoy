@@ -1,5 +1,3 @@
-# Hi, I'm Lecha 👋
-
 Systems & graphics developer focused on low-level game engine architecture, native GPU backends, Rust cryptocurrency infrastructure, and cross-platform desktop/mobile tooling.
 
 ---
