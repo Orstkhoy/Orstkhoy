@@ -8,7 +8,7 @@ Systems & graphics developer focused on low-level game engine architecture, nati
 | :--- | :--- | :--- |
 | **[GoldSrc Reborn](https://github.com/Orstkhoy/goldsrc-reborn)** | `C++20` · `Vulkan` · `DirectX 12` · `Metal` | Modern GoldSrc-compatible engine for Half-Life 1 & Counter-Strike 1.6 with native multi-RHI backends, runtime renderer switching, classic CS 1.6 server browser & Friends system, and Windows / Linux / macOS / Android builds. |
 | **[The Coin (`COIN`)](https://github.com/Orstkhoy/the-coin)** | `Rust` | Full-featured Bitcoin-architecture cryptocurrency built from scratch in Rust. |
-| **[The Coin Studio](https://github.com/Orstkhoy/the-coin-wallet)** | `Rust` | Non-custodial desktop wallet and multi-threaded mainnet CPU miner for The Coin (`COIN`). |
+| **[GoldSrc Reborn Codemap](https://github.com/Orstkhoy/goldsrc-codemap)** | `Javascript` | A tool to understand the code of [GoldSrc Reborn](https://github.com/Orstkhoy/goldsrc-reborn) better. |
 | **[RemoteLocker Hub](https://github.com/Orstkhoy/remote-locker)** | `Kotlin` · `Android` | Windows PC remote lock, biometric phone unlock, two-way clipboard & file drop, live PC desk monitor, and interactive live screenshare. |
 | **[Vaynakh Dictionary](https://github.com/Orstkhoy/Vaynakh-Dictionary)** | `Python` | Chechen language dictionary tool and linguistic resource. |
 
