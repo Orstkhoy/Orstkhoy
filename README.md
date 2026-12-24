@@ -10,6 +10,7 @@ Systems & graphics developer focused on low-level game engine architecture, nati
 | **[The Coin (`COIN`)](https://github.com/Orstkhoy/the-coin)** | `Rust` | Full-featured Bitcoin-architecture cryptocurrency built from scratch in Rust. |
 | **[GoldSrc Reborn Codemap](https://github.com/Orstkhoy/goldsrc-codemap)** | `Javascript` | A tool to understand the code of [GoldSrc Reborn](https://github.com/Orstkhoy/goldsrc-reborn) better. |
 | **[RemoteLocker Hub](https://github.com/Orstkhoy/remote-locker)** | `Kotlin` · `Android` | Windows PC remote lock, biometric phone unlock, two-way clipboard & file drop, live PC desk monitor, and interactive live screenshare. |
+| **[GoldSrc Gym](https://github.com/Orstkhoy/goldsrc-gym)** | `Python` | A clean-room reinforcement learning environment and automated QA oracle for training AI agents to play Half-Life 1 and catch engine bugs in GoldSrc Reborn. |
 | **[Vaynakh Dictionary](https://github.com/Orstkhoy/Vaynakh-Dictionary)** | `Python` | Chechen language dictionary tool and linguistic resource. |
 
 ---
