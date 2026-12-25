@@ -6,7 +6,7 @@ Systems & graphics developer focused on low-level game engine architecture, nati
 
 | Project | Stack | What it is |
 | :--- | :--- | :--- |
-| **[GoldSrc Reborn](https://github.com/Orstkhoy/goldsrc-reborn)** | `C++20` · `Vulkan` · `DirectX 12` · `Metal` | Modern GoldSrc-compatible engine for Half-Life 1 & Counter-Strike 1.6 with native multi-RHI backends, runtime renderer switching, classic CS 1.6 server browser & Friends system, and Windows / Linux / macOS / Android builds. |
+| **[GoldSrc Reborn](https://github.com/Orstkhoy/goldsrc-reborn)** | `C++20` · `Vulkan` · `DirectX 12` · `Metal` | Modern GoldSrc-compatible engine for Half-Life 1 & Counter-Strike 1.6 with native multi-RHI backends, runtime renderer switching & classic CS 1.6 server browser, and Windows / Linux / macOS / Android builds. |
 | **[GoldSrc Gym](https://github.com/Orstkhoy/goldsrc-gym)** | `Python` | A clean-room reinforcement learning environment and automated QA oracle for training AI agents to play Half-Life 1 and catch engine bugs in GoldSrc Reborn. |
 | **[The Coin (`COIN`)](https://github.com/Orstkhoy/the-coin)** | `Rust` | Full-featured Bitcoin-architecture cryptocurrency built from scratch in Rust. |
 | **[GoldSrc Reborn Codemap](https://github.com/Orstkhoy/goldsrc-codemap)** | `Javascript` | A tool to understand the code of [GoldSrc Reborn](https://github.com/Orstkhoy/goldsrc-reborn) better. |
